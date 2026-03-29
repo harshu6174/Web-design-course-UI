@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web design course</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        *
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body
+        {
+            background: linear-gradient(0,0,0,0,6),rgba(0,0,0,0.6);
+            background-image: url("https://images.pexels.com/photos/355887/pexels-photo-355887.jpeg?cs=srgb&dl=pexels-pixabay-355887.jpg&fm=jpg");
+            height: 100vh;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            color: white;
+        }
+        header
+        {
+            margin-top: 20px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 80px;
+        }
+        .logo
+        {
+            font-size: 30px;
+            font-weight: bold;
+            color: orange;
+        }
+        nav a
+        {
+            margin: 0 20px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover
+        {
+            color: orange;
+        }
+        .search-box
+        {
+            display: flex;
+            border: 3px solid orange;
+            border-radius: 7px 7px 7px 7px;
+        }
+        .search-box input
+        {
+            padding: 8px;
+            border: none;
+            outline: none;
+            border-radius: 5px 0 0 5px;
+        }
+        .search-box button
+        {
+            padding: 8px 15px;
+            background: orange;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 0 3px 3px 0;
+        }
+        .main
+        {
+            margin-top: 50px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 80px;
+        }
+        .content
+        {
+            max-width: 500px;
+            margin-left: 30px;
+        }
+        .content h1
+        {
+            font-size: 55px;
+            line-height: 1.2;
+        }
+        .content span
+        {
+            color: orange;
+        }
+        .content p
+        {
+            margin: 20px 0;
+            line-height: 1.6;
+        }
+        .join-btn
+        {
+            padding: 12px 30px;
+            background: orange;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .join-btn:hover
+        {
+            background: darkorange;
+        }
+        .login-box
+        {
+            width: 320px;
+            background: rgba(0,0,0,0.85);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.6);
+        }
+        .login-box h2
+        {
+            background: white;
+            color: orange;
+            text-align: center;
+            padding: 10px 0;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .login-box input
+        {
+            width: 100%;
+            padding: 10px;
+            margin: 12px 0;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid orange;
+            color: white;
+            outline: none;
+        }
+        .login-btn
+        {
+            width: 100%;
+            padding: 10px;
+            background: orange;
+            border: none;
+            color: white;
+            margin-top: 15px;
+            margin-bottom: 15px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .login-btn:hover
+        {
+            background: darkorange;
+        }
+        .link
+        {
+            text-align: center;
+            text-decoration: none;
+            color: white;
+        }
+        .link a
+        {
+            color: orange;
+            text-decoration: none;
+        }
+        .social
+        {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .social i
+        {
+            margin: 10px;
+            font-size: 18px;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .social i:hover
+        {
+            color: orange;
+        }
+        @media (max-width: 768px)
+        {
+            header
+            {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .main
+            {
+                flex-direction: column;
+                text-align: center;
+                padding: 20px;
+            }
+            .login-box
+            {
+                margin-top: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">PraRoz</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Service</a>
+            <a href="#">Design</a>
+            <a href="#">Contact</a>
+        </nav>
+        <div class="search-box">
+            <input type="text" placeholder="Type to search">
+            <button>Search</button>
+        </div>
+    </header>
+    <section class="main">
+        <div class="content">
+            <h1>Web Design & <br><span>Development</span><br>Course</h1>
+            <p>
+                Web design is a specialisation of the design stream. They also use html, css, WHYSIWYG editing software, mark up validators etc.. to create design elements.
+            </p>
+            <button class="join-btn">Join Us</button>
+        </div>
+        <div class="login-box">
+            <h2>Login Here</h2>
+            <form>
+                <input type="email" placeholder="Enter Email Here" required>
+                <input type="password" placeholder="Enter Password Here" required>
+                <button class="login-btn" type="submit">Login</button>
+            </form>
+            <p class="link">Don't have an account?<br><a href="#">Sign Up here</a></p>
+            <div class="social">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-google"></i>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
